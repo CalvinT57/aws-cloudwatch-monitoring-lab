@@ -66,3 +66,63 @@ Monitoring and alerting systems improve incident response by helping teams detec
 ---
 
 ## 📸 Project Screenshots
+
+### 1️⃣ EC2 Instance Running
+
+![EC2 Instance Running](screenshots/01-ec2-instance-running.png)
+
+---
+
+### 2️⃣ CloudWatch Dashboard
+
+![CloudWatch Dashboard](screenshots/02-cloudwatch-dashboard.png)
+
+---
+
+### 3️⃣ EC2 CPU Metrics
+
+![EC2 CPU Metrics](screenshots/03-ec2-cpu-metrics.png)
+
+---
+
+### 4️⃣ Create Alarm Start
+
+![Create Alarm Start](screenshots/04-create-alarm-start.png)
+
+---
+
+### 5️⃣ Metric Selection
+
+![Metric Selection](screenshots/05-select-metric.png)
+
+---
+
+### 6️⃣ Configure Threshold
+
+![Configure Threshold](screenshots/06-configure-threshold.png)
+
+---
+
+### 7️⃣ SNS Notification Configuration
+
+![SNS Notification Configuration](screenshots/07-alarm-notification-step.png)
+
+---
+
+### 8️⃣ Alarm Review
+
+![Alarm Review](screenshots/08-review-alarm.png)
+
+---
+
+### 9️⃣ Alarm Successfully Created
+
+![Alarm Successfully Created](screenshots/09-alarm-created-successfully.png)
+
+---
+
+## ✅ Project Outcome
+
+This lab successfully demonstrated how to configure AWS CloudWatch monitoring and alerting for EC2 infrastructure. The project implemented threshold based monitoring, SNS notifications, operational alerting, and incident response workflows within AWS.
+
+The completed environment now automatically monitors CPU utilization and sends notifications whenever abnormal resource utilization exceeds defined thresholds.
